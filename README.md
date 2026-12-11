@@ -1,0 +1,2 @@
+# King-County-House-Price-Analysis-Regression-Modeling
+Analyzed 21,613 King County residential property sales (kc_house_data.csv) in Python using pandas, matplotlib, seaborn, and scikit-learn to uncover key price drivers—including waterfront status and living area (sqft_above)—and benchmark Linear Regression, a polynomial feature pipeline, and Ridge Regression (alpha=0.1) models for home valuation.   
